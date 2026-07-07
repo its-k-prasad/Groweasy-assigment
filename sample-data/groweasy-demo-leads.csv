@@ -1,0 +1,7 @@
+Lead Created,Full Name,Primary Email,Phone Number,Company,City,State,Country,Assigned To,Lead Stage,Remarks,Campaign,Possession,Requirement
+2026-05-13 14:20:48,John Doe,john.doe@example.com,+91 9876543210,GrowEasy,Mumbai,Maharashtra,India,test@groweasy.ai,follow up,Client is asking to reschedule demo,leads_on_demand,Ready to move,Looking for 2BHK apartment
+13/05/2026,Sarah Johnson,sarah.johnson@example.com,9876543211,Tech Solutions,Bangalore,Karnataka,India,owner@groweasy.ai,busy,"Person was busy, call next week",eden park,3 months,Interested in premium plan
+May 13, 2026,Rajesh Patel,rajesh.patel@example.com,+91-9876543212,Startup Inc,Delhi,Delhi,India,sales@groweasy.ai,not interested,Not interested in our services,unknown campaign,,Asked not to call again
+2026-05-13 14:35:22,Priya Singh,"priya.singh@example.com, priya.work@example.com","+91 9876543213 / 9876543214",Enterprise Corp,Pune,Maharashtra,India,test@groweasy.ai,deal closed,"Deal closed, onboarding in progress",meridian_tower,Immediate,Needs invoice today
+2026-05-14 10:10:00,Aman Verma,,9988776655,,Hyderabad,Telangana,India,agent@groweasy.ai,new lead,Whatsapp lead asking for price,sarjapur_plots,6 months,Looking for plot investment
+2026-05-14 11:00:00,Invalid Row,,,,,,,,,,,,No email and no phone so this should be skipped
